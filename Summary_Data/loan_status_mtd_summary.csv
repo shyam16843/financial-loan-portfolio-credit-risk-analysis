@@ -1,0 +1,4 @@
+loan_status,mtd_total_loans,mtd_funded_amount,mtd_amount_received
+"Fully Paid",3452,41302025,47815851
+"Charged Off",649,8732775,5324211
+Current,213,3946625,4934318

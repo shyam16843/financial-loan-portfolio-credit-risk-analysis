@@ -1,0 +1,4 @@
+loan_status,total_loans,total_funded_amount,total_amount_received,avg_interest_rate,avg_dti
+"Charged Off",5333,65532225,37284763,13.88,14
+"Fully Paid",32145,351358350,411586256,11.64,13.17
+Current,1098,18866500,24199914,15.1,14.72

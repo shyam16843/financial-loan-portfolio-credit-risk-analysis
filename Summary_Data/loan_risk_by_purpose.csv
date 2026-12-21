@@ -1,0 +1,15 @@
+purpose,total_loans,charged_off_loans,charged_off_rate
+car,1497,155,10.35
+"credit card",4998,508,10.16
+"Debt consolidation",18214,2651,14.55
+educational,315,50,15.87
+"home improvement",2876,327,11.37
+house,366,57,15.57
+"major purchase",2110,206,9.76
+medical,667,100,14.99
+moving,559,84,15.03
+other,3824,587,15.35
+renewable_energy,94,17,18.09
+"small business",1776,455,25.62
+vacation,352,50,14.20
+wedding,928,86,9.27

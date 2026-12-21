@@ -1,0 +1,6 @@
+home_ownership,total_loans,total_funded_amount,total_amount_received,charged_off_loans,charged_off_percentage
+RENT,18439,185768475,201823056,2687,14.57
+MORTGAGE,17198,219329150,238474438,2231,12.97
+OWN,2838,29597675,31729129,397,13.99
+OTHER,98,1044975,1025257,18,18.37
+NONE,3,16800,19053,0,0.00

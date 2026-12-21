@@ -1,0 +1,5 @@
+income_group,total_loans,charged_off_loans,charged_off_percentage
+"30K - 60K",15678,2391,15.25
+"60K - 100K",13318,1706,12.81
+"Below 30K",3435,599,17.44
+100K+,6145,637,10.37

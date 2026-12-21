@@ -1,0 +1,6 @@
+loan_amount_group,total_loans,charged_off_loans,charged_off_rate
+"Below 5K",7136,917,12.85
+10K-15K,8743,1111,12.71
+5K-10K,11794,1481,12.56
+20K+,6133,1058,17.25
+15K-20K,4770,766,16.06
