@@ -105,6 +105,7 @@ Four interactive dashboards were developed using the CSV files exported from the
 Provides an overview of the overall financial loan portfolio through key performance indicators and loan distribution analysis.
 
 Key areas:
+
 - Total loan applications.
 - Total funded amount.
 - Total amount received.
@@ -119,6 +120,7 @@ Key areas:
 Examines loan performance and credit risk across different borrower and loan characteristics.
 
 Key areas:
+
 - Loan risk by grade.
 - Loan purpose analysis.
 - Loan term analysis.
@@ -133,6 +135,7 @@ Key areas:
 Focuses on the geographic distribution of loans and their financial performance.
 
 Key areas:
+
 - State-wise loan distribution.
 - Funded amount across states.
 - Geographic loan performance.
@@ -145,6 +148,7 @@ Key areas:
 Compares Month-to-Date and Previous Month-to-Date performance to understand changes in loan applications and financial indicators.
 
 Key areas:
+
 - Loan application comparison.
 - Total funded amount comparison.
 - Total amount received comparison.
@@ -224,7 +228,13 @@ These findings provide a descriptive view of lending activity, portfolio composi
 
 ![MTD vs PMTD Analysis](Dashboard_Screenshots/04_MTD_vs_PMTD_Analysis.png)
 
-## 9. Project Structure
+## 9. Project Presentation
+
+The project presentation provides an overview of the business objectives, SQL analysis, Tableau dashboards, and key business insights.
+
+- [View PowerPoint Presentation](Presentation/Financial_Loan_Portfolio_and_Credit_Risk_Analysis.pptx)
+
+## 10. Project Structure
 
 ```text
 financial-loan-portfolio-credit-risk-analysis/
@@ -262,10 +272,13 @@ financial-loan-portfolio-credit-risk-analysis/
 │   ├── 03_Geographic_Loan_Performance.png
 │   └── 04_MTD_vs_PMTD_Analysis.png
 │
+├── Presentation/
+│   └── Financial_Loan_Portfolio_and_Credit_Risk_Analysis.pptx
+│
 └── README.md
 ```
 
-## 10. How to Explore the Project
+## 11. How to Explore the Project
 
 ### Step 1: Dataset Setup
 
@@ -289,7 +302,12 @@ financial-loan-portfolio-credit-risk-analysis/
 - Use the CSV files in `Summary_Data` if the data sources need to be reconnected.
 - Explore the four interactive dashboards.
 
-## 11. Author
+### Step 4: Project Presentation
+
+- Open the PowerPoint presentation from the `Presentation` folder.
+- Review the project workflow, analysis, dashboards, and key findings.
+
+## 12. Author
 
 **Ghanashyam T V**
 
