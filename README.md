@@ -232,7 +232,7 @@ These findings provide a descriptive view of lending activity, portfolio composi
 
 The project presentation provides an overview of the business objectives, SQL analysis, Tableau dashboards, and key business insights.
 
-- [View PowerPoint Presentation](Presentation/Financial_Loan_Portfolio_and_Credit_Risk_Analysis.pptx)
+- [View PowerPoint Presentation](Presentation/Financial_Loan_Portfolio_Credit_Risk_Analysis_13_Slides.pptx)
 
 ## 10. Project Structure
 
@@ -273,7 +273,7 @@ financial-loan-portfolio-credit-risk-analysis/
 │   └── 04_MTD_vs_PMTD_Analysis.png
 │
 ├── Presentation/
-│   └── Financial_Loan_Portfolio_and_Credit_Risk_Analysis.pptx
+│   └── Financial_Loan_Portfolio_Credit_Risk_Analysis_13_Slides.pptx
 │
 └── README.md
 ```
