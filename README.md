@@ -196,7 +196,7 @@ financial-loan-portfolio-credit-risk-analysis/
 │   └── project.sql
 │
 ├── Tableau/
-│   └── Financial_Loan_Portfolio_and_Credit_Risk_Analysis.twbx
+│   └── Financial Loan Portfolio and Credit Risk Analysis.twbx
 │
 ├── Summary_Data/
 │   ├── loan_monthly_summary.csv
