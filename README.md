@@ -154,16 +154,57 @@ Key areas:
 
 ## 7. Key Business Insights
 
-The analysis is designed to evaluate:
+The analysis of 38,576 loan applications revealed the following insights into portfolio performance, borrower risk patterns, lending activity, and geographic distribution.
 
-- Overall loan portfolio performance and lending activity.
-- The distribution of good loans and charged-off loans.
-- Credit risk patterns across loan grades, purposes and terms.
-- Relationships between borrower characteristics and loan outcomes.
-- Geographic differences in loan funding and charged-off rates.
-- Changes in loan applications and financial performance across reporting periods.
+### 1. Overall Loan Portfolio Performance
 
-The final business conclusions should be interpreted using the actual results from the SQL views and Tableau dashboards. Charged-off rates are descriptive indicators and do not establish that a particular borrower characteristic caused a loan default.
+- The portfolio recorded 38,576 loan applications with a total funded amount of approximately 435.76 million.
+- Fully paid loans accounted for 83.33% of all loans, while charged-off loans represented 13.82%.
+- Good loans, comprising Fully Paid and Current loans, accounted for 86.18% of the total portfolio.
+- The total amount received was approximately 473.07 million.
+
+### 2. Credit Risk Across Loan Grades
+
+- Loan grades showed noticeable differences in charged-off rates.
+- Grade G recorded the highest charged-off rate at 31.31%, followed by Grade F at 30.25%.
+- Grade A had the lowest charged-off rate at 5.70%.
+- The results indicate higher observed charged-off rates among lower-rated loan grades.
+
+### 3. Loan Purpose and Risk Analysis
+
+- Debt consolidation represented the largest loan purpose category, with 18,214 applications.
+- Small business loans recorded the highest charged-off rate among the major loan purpose categories, at 25.62%.
+- Debt consolidation loans had a charged-off rate of 14.55%.
+- Wedding and major purchase loans recorded comparatively lower charged-off rates of 9.27% and 9.76%, respectively.
+
+### 4. Loan Term and Borrower Characteristics
+
+- Loans with a 60-month term recorded a charged-off rate of 22.34%, compared with 10.71% for 36-month loans.
+- Borrowers in the 20%–30% DTI category recorded a charged-off rate of 15.59%.
+- The below-30K annual income group recorded a charged-off rate of 17.44%, compared with 10.37% for borrowers in the 100K+ income group.
+
+### 5. Geographic Loan Performance
+
+- California recorded the highest loan volume, with 6,894 applications and approximately 78.48 million in funded amounts.
+- Florida recorded a charged-off rate of 17.27%, while Texas recorded 11.30%.
+- Geographic comparisons revealed differences in loan distribution and charged-off rates across states.
+
+### 6. Monthly Lending Trends
+
+- Loan applications increased from 2,332 in January 2021 to 4,314 in December 2021, representing an increase of approximately 85%.
+- December recorded the highest monthly application volume and funded amount in the dataset.
+
+### 7. MTD vs PMTD Performance
+
+Based on the reporting date of December 12, 2021:
+
+- Month-to-Date loan applications increased by 6.94% compared with Previous Month-to-Date.
+- Total funded amount increased by 13.05%.
+- Total amount received increased by 15.86%.
+- Average interest rate increased from 11.94% to 12.36%.
+- Average DTI increased from 13.30% to 13.67%.
+
+These findings provide a descriptive view of lending activity, portfolio composition, and observed credit risk patterns. Charged-off rates represent historical loan outcomes and should not be interpreted as evidence that individual borrower characteristics directly cause loan defaults.
 
 ## 8. Dashboard Screenshots
 
